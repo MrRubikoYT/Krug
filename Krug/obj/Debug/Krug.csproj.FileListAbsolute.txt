@@ -1,0 +1,10 @@
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.csproj.AssemblyReference.cache
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.Properties.Resources.resources
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.csproj.GenerateResource.cache
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.csproj.CoreCompileInputs.cache
+C:\Users\Kondr\source\repos\Krug\Krug\bin\Debug\Krug.exe.config
+C:\Users\Kondr\source\repos\Krug\Krug\bin\Debug\Krug.exe
+C:\Users\Kondr\source\repos\Krug\Krug\bin\Debug\Krug.pdb
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.Form1.resources
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.exe
+C:\Users\Kondr\source\repos\Krug\Krug\obj\Debug\Krug.pdb
